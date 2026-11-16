@@ -1411,6 +1411,300 @@ img {
 }
 
 
+
+/* =================================
+   CREATIVE RAVE - FEATURED SLIDER
+================================= */
+
+.featured-work {
+  --featured-bg: #f4f4f2;
+  --featured-text: #202020;
+  --featured-muted: #777777;
+  --featured-accent: #222222;
+
+  width: 100%;
+  margin: 45px 0 65px;
+  color: var(--featured-text);
+}
+
+/* HEADER */
+
+.featured-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.featured-label {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: var(--white);
+}
+
+.featured-heading h3 {
+  font-size: 30px;
+  margin: 8px 0;
+  color: var(--white);
+}
+
+.featured-heading p {
+  font-size: 15px;
+  color: var(--white);
+  margin: 0;
+}
+
+/* NAVIGATIE KNOPPEN */
+
+.featured-controls {
+  display: flex;
+  gap: 9px;
+}
+
+.featured-controls button {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #cccccc;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--featured-text);
+  font-size: 19px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.featured-controls button:hover {
+  background: var(--featured-accent);
+  color: white;
+  border-color: var(--featured-accent);
+}
+
+/* SLIDER */
+
+.featured-track {
+  position: relative;
+  display: flex;
+  gap: 22px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 10px;
+}
+
+.featured-track::-webkit-scrollbar {
+  display: none;
+}
+
+/* PROJECT SLIDE */
+
+.featured-slide {
+  flex: 0 0 100%;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  background: var(--featured-bg);
+  color: var(--featured-text);
+  text-decoration: none;
+  border-radius: 10px;
+  overflow: hidden;
+  scroll-snap-align: start;
+}
+
+/* AFBEELDING */
+
+.featured-image {
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+}
+
+.featured-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.featured-slide:hover .featured-image img {
+  transform: scale(1.035);
+}
+
+/* PROJECT TEKST */
+
+.featured-info {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.project-type {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: var(--featured-muted);
+}
+
+.featured-info h4 {
+  font-size: 30px;
+  line-height: 1.2;
+  margin: 17px 0 12px;
+}
+
+.featured-info p {
+  color: var(--featured-muted);
+  font-size: 15px;
+  line-height: 1.7;
+  max-width: 380px;
+}
+
+.featured-link {
+  display: inline-block;
+  margin-top: 18px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.featured-link:hover {
+  color: var(--darkpink);;
+}
+
+.featured-link span {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.featured-slide:hover .featured-link span {
+  transform: translateX(5px);
+}
+
+/* ONDERZIJDE SLIDER */
+
+.featured-footer {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 17px;
+}
+
+#featuredCounter {
+  font-size: 12px;
+  color: var(--featured-muted);
+  white-space: nowrap;
+}
+
+.featured-progress {
+  height: 2px;
+  flex: 1;
+  background: #dddddd;
+  overflow: hidden;
+}
+
+#featuredProgress {
+  display: block;
+  height: 100%;
+  width: 33.333%;
+  background: var(--featured-accent);
+  transition: width 0.3s ease;
+}
+
+.featured-pause {
+  background: none;
+  border: none;
+  color: var(--featured-muted);
+  font-size: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* TABLET */
+
+@media (max-width: 850px) {
+
+  .featured-slide {
+    grid-template-columns: 1.1fr 1fr;
+  }
+
+  .featured-image {
+    height: 320px;
+  }
+
+  .featured-info {
+    padding: 25px;
+  }
+
+  .featured-info h4 {
+    font-size: 25px;
+  }
+}
+
+/* MOBIEL */
+
+@media (max-width: 600px) {
+
+  .featured-work {
+    margin: 35px 0 50px;
+  }
+
+  .featured-heading h3 {
+    font-size: 25px;
+  }
+
+  .featured-heading p {
+    font-size: 13px;
+  }
+
+  .featured-slide {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-image {
+    height: 230px;
+  }
+
+  .featured-info {
+    padding: 23px;
+  }
+
+  .featured-info h4 {
+    font-size: 24px;
+    margin: 12px 0 8px;
+  }
+
+  .featured-info p {
+    font-size: 14px;
+  }
+
+  .featured-controls button {
+    width: 36px;
+    height: 36px;
+  }
+
+  .featured-footer {
+    gap: 12px;
+  }
+}
+
+/* TOEGANKELIJKHEID */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .featured-track {
+    scroll-behavior: auto;
+  }
+
+  .featured-image img,
+  .featured-link span {
+    transition: none;
+  }
+}
+
+
+
 /* =========================================================
    26. REDUCE MOTION
    ========================================================= */
