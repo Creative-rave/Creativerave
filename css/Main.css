@@ -2338,3 +2338,428 @@ html.js-enabled .reveal.is-visible {
     }
 }
 
+
+/* =========================================================
+   HEADER - ALGEMEEN
+   ========================================================= */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    padding: 15px 0;
+    background: transparent;
+}
+
+.header-container {
+    width: 95%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.site-nav {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 70px;
+    padding: 10px 30px;
+    border: 2px solid var(--pink);
+    border-radius: 100px;
+    background: rgba(35, 35, 38, 0.92);
+    backdrop-filter: blur(10px);
+    box-shadow: inset 0 0 8px 1px var(--pink);
+}
+
+/* LOGO */
+
+.site-logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    z-index: 1003;
+}
+
+.site-logo img {
+    display: block;
+    width: 55px;
+    height: auto;
+}
+
+/* DESKTOP NAVIGATIE */
+
+.desktop-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(25px, 4vw, 55px);
+    list-style: none;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.desktop-nav > li {
+    position: relative;
+}
+
+.desktop-nav a,
+.desktop-projects summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 8px;
+    color: var(--white);
+    font-size: var(--menu);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.desktop-nav a:hover,
+.desktop-projects summary:hover {
+    color: var(--pink);
+}
+
+.desktop-projects summary {
+    list-style: none;
+}
+
+.desktop-projects summary::-webkit-details-marker {
+    display: none;
+}
+
+.menu-arrow {
+    display: inline-block;
+    transition: transform 0.25s ease;
+}
+
+.desktop-projects[open] .menu-arrow,
+.mobile-projects[open] .menu-arrow {
+    transform: rotate(180deg);
+}
+
+/* DESKTOP PROJECT DROPDOWN */
+
+.desktop-projects {
+    position: relative;
+}
+
+.desktop-projects-dropdown {
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 50%;
+    z-index: 1001;
+
+    display: none;
+    width: 260px;
+    padding: 10px;
+
+    list-style: none;
+    background: var(--darkblue);
+    border: 1px solid var(--pink);
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+
+    transform: translateX(-50%);
+}
+
+.desktop-projects[open] .desktop-projects-dropdown {
+    display: block;
+}
+
+.desktop-projects-dropdown li {
+    width: 100%;
+}
+
+.desktop-projects-dropdown a {
+    display: block;
+    width: 100%;
+    padding: 13px 15px;
+    border-radius: 8px;
+    white-space: normal;
+}
+
+.desktop-projects-dropdown a:hover {
+    background: var(--darkpink);
+    color: var(--white);
+}
+
+/* HAMBURGER MENU: STANDAARD VERBORGEN */
+
+.mobile-nav {
+    display: none;
+}
+
+/* TOEGANKELIJKHEID */
+
+.site-nav a:focus-visible,
+.site-nav summary:focus-visible {
+    outline: 3px solid var(--pink);
+    outline-offset: 4px;
+    border-radius: 5px;
+}
+
+/* =========================================================
+   TABLET
+   601px TOT EN MET 1024px
+   ========================================================= */
+
+@media (max-width: 1024px) {
+
+    .site-header {
+        padding: 10px 0;
+    }
+
+    .header-container {
+        width: 95%;
+    }
+
+    .site-nav {
+        min-height: 65px;
+        padding: 8px 20px;
+        border-radius: 25px;
+    }
+
+    /* Desktopnavigatie verbergen */
+
+    .desktop-nav {
+        display: none;
+    }
+
+    /* Logo links */
+
+    .site-logo {
+        margin-right: auto;
+    }
+
+    .site-logo img {
+        width: 50px;
+    }
+
+    /* Hamburger rechts */
+
+    .mobile-nav {
+        display: block;
+        position: relative;
+        z-index: 1002;
+    }
+
+    .mobile-nav-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+
+        width: 48px;
+        height: 48px;
+
+        list-style: none;
+        cursor: pointer;
+        border-radius: 10px;
+    }
+
+    .mobile-nav-toggle::-webkit-details-marker {
+        display: none;
+    }
+
+    .mobile-nav-toggle span {
+        display: block;
+        width: 26px;
+        height: 2px;
+        background: var(--white);
+        border-radius: 5px;
+        transition:
+            transform 0.25s ease,
+            opacity 0.25s ease;
+    }
+
+    /* Hamburger verandert in een kruisje */
+
+    .mobile-nav[open] .mobile-nav-toggle span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .mobile-nav[open] .mobile-nav-toggle span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .mobile-nav[open] .mobile-nav-toggle span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    /* MENU OVER HET SCHERM */
+
+    .mobile-nav-panel {
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+
+        width: 90%;
+        max-width: 700px;
+        height: 100vh;
+        height: 100dvh;
+
+        overflow-y: auto;
+        overscroll-behavior: contain;
+
+        padding: 110px 40px 40px;
+
+        background: var(--darkblue);
+        border-left: 2px solid var(--pink);
+        box-shadow: -10px 0 40px rgba(0, 0, 0, 0.4);
+
+        z-index: -1;
+    }
+
+    /* Navigatielinks */
+
+    .mobile-nav-links {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+        width: 100%;
+        max-width: 550px;
+        margin: 0 auto;
+        padding: 0;
+
+        list-style: none;
+    }
+
+    .mobile-nav-links > li > a,
+    .mobile-projects > summary {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        width: 100%;
+        padding: 18px 20px;
+
+        color: var(--white);
+        font-size: clamp(18px, 2.5vw, 24px);
+        text-decoration: none;
+
+        border-radius: 10px;
+        background: var(--offblue);
+        cursor: pointer;
+        list-style: none;
+    }
+
+    .mobile-nav-links > li > a:hover,
+    .mobile-projects > summary:hover {
+        background: var(--darkpink);
+    }
+
+    .mobile-projects > summary::-webkit-details-marker {
+        display: none;
+    }
+
+    /* SUBPROJECTEN */
+
+    .mobile-projects-dropdown {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+
+        margin: 8px 0 10px;
+        padding: 0 0 0 15px;
+
+        list-style: none;
+        border-left: 2px solid var(--pink);
+    }
+
+    .mobile-projects-dropdown a {
+        display: block;
+        padding: 14px 18px;
+
+        color: var(--white);
+        font-size: var(--text-P);
+        text-decoration: none;
+        line-height: 1.4;
+
+        border-radius: 8px;
+        transition: background-color 0.2s ease;
+    }
+
+    .mobile-projects-dropdown a:hover {
+        background: var(--darkpink);
+    }
+}
+
+/* =========================================================
+   MOBIEL
+   MAXIMAAL 600px
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    .site-header {
+        padding: 8px 0;
+    }
+
+    .header-container {
+        width: 96%;
+    }
+
+    .site-nav {
+        min-height: 60px;
+        padding: 6px 12px;
+        border-radius: 20px;
+    }
+
+    .site-logo img {
+        width: 45px;
+    }
+
+    .mobile-nav-toggle {
+        width: 44px;
+        height: 44px;
+    }
+
+    /* Menu vult het volledige scherm */
+
+    .mobile-nav-panel {
+        width: 100%;
+        max-width: none;
+
+        padding: 100px 20px 30px;
+
+        border-left: none;
+        border-radius: 0;
+    }
+
+    .mobile-nav-links {
+        gap: 8px;
+    }
+
+    .mobile-nav-links > li > a,
+    .mobile-projects > summary {
+        padding: 17px 18px;
+        font-size: 20px;
+    }
+
+    .mobile-projects-dropdown {
+        padding-left: 10px;
+    }
+
+    .mobile-projects-dropdown a {
+        padding: 15px;
+        font-size: 16px;
+    }
+}
+
+/* =========================================================
+   REDUCE MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .mobile-nav-toggle span,
+    .menu-arrow {
+        transition: none;
+    }
+}
+
+
