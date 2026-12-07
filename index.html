@@ -32,12 +32,12 @@ Projecten
 </summary>
 
 <ul class="desktop-projects-dropdown">
-<li><a href="./work-page/Eigen-ontwikkeling.html">Eigen ontwikkeling</a></li>
-<li><a href="./work-page/Borboleta-music.html">Borboleta music</a></li>
-<li><a href="./work-page/RM-sanitair.html">RM-sanitair</a></li>
-<li><a href="./work-page/Studie-mediavormgever.html">Mediavormgever</a></li>
-<li><a href="./work-page/Meesterwerk-mediavormgever.html">Meesterwerk EXPO</a></li>
-<li><a href="./work-page/Tikibarber.html">The Tiki Barber</a></li>
+<li><a href="./pages/eigen-ontwikkeling.html">Eigen ontwikkeling</a></li>
+<li><a href="./pages/borboleta-music.html">Borboleta music</a></li>
+<li><a href="./pages/rm-sanitair.html">RM-sanitair</a></li>
+<li><a href="./pages/mediavormgever.html">Mediavormgever</a></li>
+<li><a href="./pages/meesterwerk-expo.html">Meesterwerk EXPO</a></li>
+<li><a href="./pages/the-tikki-barber.html">The Tikki Barber</a></li>
 </ul>
 </details>
 </li>
@@ -45,7 +45,8 @@ Projecten
 
 <!-- Mobiele navigatie -->
 <details class="mobile-nav">
-<summary class="mobile-nav-toggle" aria-label="Navigatiemenu">
+<summary class="mobile-nav-toggle"
+         aria-label="Navigatiemenu openen of sluiten">
 <span></span>
 <span></span>
 <span></span>
@@ -63,12 +64,12 @@ Projecten
 </summary>
 
 <ul class="mobile-projects-dropdown">
-<li><a href="./work-page/Eigen-ontwikkeling.html">Eigen ontwikkeling</a></li>
-<li><a href="./work-page/Borboleta-music.html">Borboleta music</a></li>
-<li><a href="./work-page/RM-sanitair.html">RM-sanitair</a></li>
-<li><a href="./work-page/Studie-mediavormgever.html">Mediavormgever</a></li>
-<li><a href="./work-page/Meesterwerk-mediavormgever.html">Meesterwerk EXPO</a></li>
-<li><a href="./work-page/Tikibarber.html">The Tiki Barber</a></li>
+<li><a href="./pages/eigen-ontwikkeling.html">Eigen ontwikkeling</a></li>
+<li><a href="./pages/borboleta-music.html">Borboleta music</a></li>
+<li><a href="./pages/rm-sanitair.html">RM-sanitair</a></li>
+<li><a href="./pages/mediavormgever.html">Mediavormgever</a></li>
+<li><a href="./pages/meesterwerk-expo.html">Meesterwerk EXPO</a></li>
+<li><a href="./pages/the-tikki-barber.html">The Tikki Barber</a></li>
 </ul>
 </details>
 </li>
@@ -90,16 +91,16 @@ Projecten
                 <p>CREATIVE RAVE — CREATIVE PORTFOLIO</p>
                 <h1>Van idee naar beeld. Van beeld naar jouw verhaal.</h1>
                 <p>
-                  Ik combineer grafisch ontwerp, fotografie,
-                    video en content om ideeën zichtbaar te maken.
+                  Van eerste idee tot eindresultaat. Ik geef jouw verhalen vorm met grafisch ontwerp, fotografie, video en content.
+                   Bekijk mijn werk en ontdek wat ik voor jouw idee kan betekenen.
                 </p>
                
-                <a href="./pages/about.html" class="btn btn-pink">Over mij</a>
-                <a href="./pages/projects.html" class="btn btn-white">Projecten</a>  
+                <a href="./pages/about.html" class="btn btn-pink" id="contact-me">Bespreek jou project</a>
+                <a href="./pages/projects.html" class="btn btn-white">Mijn werk</a>  
                  </div>
 
                 <figure class="afbeelding-links">
-                    <img src="./images/Grid_activity-Me.png" alt="Creative Rave | Mixed media">
+                    <img src="./images/Me.png" alt="Creative Rave">
                 </figure>
              </div>
     </section>
@@ -116,8 +117,57 @@ Projecten
                 </h3>
             </div>
 
+            <div class="cards-display">
 
-<!-- FEATURED PROJECTS SLIDER -->
+                <article class="cards reveal">
+                    <div class="cards-images">
+                        <a href="./work-page/eigen-ontwikkeling.html">
+                            <img src="./images/Japan_Mock-up_Max.png" alt="Japan-poster | mock-up">
+                        </a>
+                    </div>
+
+                    <h3>Eigen ontwikkeling</h3>
+
+                    <p>In fotografie, grafisch ontwerp en mixed media.</p>
+                    
+                </article>
+
+                <article class="cards reveal">
+                    <div class="cards-images">
+                        <a href="./work-page/Borboleta-music.html">
+                            <img src="./images/Vistekaart_Andre.png" alt="Borboleta Music">
+                        </a>
+                    </div>
+
+                    <h3>Borboleta Music</h3>
+
+                    <p>Mijn werk als contentmaker bij Borboleta Music.</p>
+
+                </article>
+
+                <article class="cards reveal">
+                    <div class="cards-images">
+                        <a href="./work-page/RM-Sanitiar.html">
+                            <img src="./images/Showroom-peak_bad.JPG" alt="Showroom RM-Sanitair">
+                        </a>
+                    </div>
+
+                    <h3>RM-Sanitair</h3>
+
+                    <p>Stage in 2026: mijn werk in mixed media, grafisch ontwerp en fotografie.</p>
+
+                </article>
+            </div>
+
+            <div class="align-center">
+                <a class="btn btn-white" href="./pages/projects.html">
+                    Bekijk alle projecten
+                </a>
+            </div>
+             
+        </div>
+
+        <!-- FEATURED PROJECTS SLIDER -->
 
 <div class="featured-work">
 
@@ -146,20 +196,21 @@ Projecten
     <a href="./work-page/borboleta-music.html" class="featured-slide">
 
       <div class="featured-image">
-        <img src="./images/poster_muziek&literatuur-Bert.jpeg"
+        <img src="./images/borboleta in brazilie.jpeg"
              alt="Afbeelding van project één">
       </div>
 
       <div class="featured-info">
         <span class="project-type">
-          Borboleta Music / 29-11-26
+          Borboleta Music / 21-10-26
         </span>
 
-        <h4>Borboleta Music & Bert Wagendorp</h4>
+        <h4>Borboleta Music in Brazilië</h4>
 
         <p>
-          Een nieuwe poster voor muziek & literatuur waar Bert wagendrop samen met André Kerver spelen in de tor.
-          Een nieuwe strakke look voor de poster van Borboleta Music, bij muziek & literatuur.
+          Find Calm is nu ook in brazilie.
+          wat ik bijzonder vind gezien ik betrokken werd bij het maken van de content voor dit project.
+          met enkele telefoontjes en appjes op afstand om het zo goed mogelijk op te leveren.
         </p>
 
         <span class="featured-link">
@@ -239,58 +290,6 @@ Projecten
     </button>
   </div>
 </div>
-
-
-
-            <div class="cards-display">
-
-                <article class="cards reveal">
-                    <div class="cards-images">
-                        <a href="./work-page/eigen-ontwikkeling.html">
-                            <img src="./images/Japan_Mock-up_Max.png" alt="Japan-poster | mock-up">
-                        </a>
-                    </div>
-
-                    <h3>Eigen ontwikkeling</h3>
-
-                    <p>In fotografie, grafisch ontwerp en mixed media.</p>
-                    
-                </article>
-
-                <article class="cards reveal">
-                    <div class="cards-images">
-                        <a href="./work-page/Borboleta-music.html">
-                            <img src="./images/Vistekaart_Andre.png" alt="Borboleta Music">
-                        </a>
-                    </div>
-
-                    <h3>Borboleta Music</h3>
-
-                    <p>Mijn werk als contentmaker bij Borboleta Music.</p>
-
-                </article>
-
-                <article class="cards reveal">
-                    <div class="cards-images">
-                        <a href="./work-page/RM-Sanitiar.html">
-                            <img src="./images/Showroom-peak_bad.JPG" alt="Showroom RM-Sanitair">
-                        </a>
-                    </div>
-
-                    <h3>RM-Sanitair</h3>
-
-                    <p>Stage in 2026: mijn werk in mixed media, grafisch ontwerp en fotografie.</p>
-
-                </article>
-            </div>
-
-            <div class="align-center">
-                <a class="btn btn-white" href="./pages/projects.html">
-                    Naar het projectenoverzicht
-                </a>
-            </div>
-             
-        </div>
     </section>
 
     <section class="Home-about-bg">
