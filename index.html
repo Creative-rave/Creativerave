@@ -1,342 +1,319 @@
-
 <!DOCTYPE html>
 <html lang="nl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <link rel="stylesheet" href="./css/Main.css">
     <link rel="stylesheet" href="./css/Index.css">
     <link rel="icon" type="image/x-icon" href="./favicon-upscaled.ico">
+
     <title>Home | Creative Rave</title>
 </head>
 <body>
-    
+
 <header class="site-header">
     <div class="header-container">
         <nav class="site-nav" aria-label="Hoofdnavigatie">
 
+            <a class="site-logo" href="./index.html" aria-label="Creative Rave, home">
+                <img src="./images/OwnLOGO-1.png" alt="Creative Rave">
+            </a>
 
-<a class="site-logo" href="./index.html" aria-label="Creative Rave, home">
-<img src="./images/OwnLOGO-1.png" alt="Creative Rave">
-</a>
+            <ul class="desktop-nav">
+                <li><a href="./index.html" aria-current="page">Home</a></li>
+                <li><a href="./pages/about.html">Over mij</a></li>
+                <li>
+                    <details class="desktop-projects">
+                        <summary>
+                            Projecten
+                            <span class="menu-arrow" aria-hidden="true">▾</span>
+                        </summary>
 
-<!-- Desktopnavigatie -->
-<ul class="desktop-nav">
-<li><a href="./index.html">Home</a></li>
-<li><a href="./pages/about.html">Over mij</a></li>
-<li>
-<details class="desktop-projects">
-<summary>
-Projecten
-<span class="menu-arrow" aria-hidden="true">▾</span>
-</summary>
+                        <ul class="desktop-projects-dropdown">
+                            <li><a href="./pages/eigen-ontwikkeling.html">Eigen ontwikkeling</a></li>
+                            <li><a href="./pages/borboleta-music.html">Borboleta music</a></li>
+                            <li><a href="./pages/rm-sanitair.html">RM-sanitair</a></li>
+                            <li><a href="./pages/mediavormgever.html">Mediavormgever</a></li>
+                            <li><a href="./pages/meesterwerk-expo.html">Meesterwerk EXPO</a></li>
+                            <li><a href="./pages/the-tikki-barber.html">The Tikki Barber</a></li>
+                        </ul>
+                    </details>
+                </li>
+            </ul>
 
-<ul class="desktop-projects-dropdown">
-<li><a href="./pages/eigen-ontwikkeling.html">Eigen ontwikkeling</a></li>
-<li><a href="./pages/borboleta-music.html">Borboleta music</a></li>
-<li><a href="./pages/rm-sanitair.html">RM-sanitair</a></li>
-<li><a href="./pages/mediavormgever.html">Mediavormgever</a></li>
-<li><a href="./pages/meesterwerk-expo.html">Meesterwerk EXPO</a></li>
-<li><a href="./pages/the-tikki-barber.html">The Tikki Barber</a></li>
-</ul>
-</details>
-</li>
-</ul>
+            <details class="mobile-nav">
+                <summary class="mobile-nav-toggle" aria-label="Navigatiemenu openen of sluiten">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </summary>
 
-<!-- Mobiele navigatie -->
-<details class="mobile-nav">
-<summary class="mobile-nav-toggle"
-         aria-label="Navigatiemenu openen of sluiten">
-<span></span>
-<span></span>
-<span></span>
-</summary>
+                <div class="mobile-nav-panel">
+                    <ul class="mobile-nav-links">
+                        <li><a href="./index.html" aria-current="page">Home</a></li>
+                        <li><a href="./pages/about.html">Over mij</a></li>
+                        <li>
+                            <details class="mobile-projects">
+                                <summary>
+                                    Projecten
+                                    <span class="menu-arrow" aria-hidden="true">▾</span>
+                                </summary>
 
-<div class="mobile-nav-panel">
-<ul class="mobile-nav-links">
-<li><a href="./index.html">Home</a></li>
-<li><a href="./pages/about.html">Over mij</a></li>
-<li>
-<details class="mobile-projects">
-<summary>
-Projecten
-<span class="menu-arrow" aria-hidden="true">▾</span>
-</summary>
+                                <ul class="mobile-projects-dropdown">
+                                    <li><a href="./pages/eigen-ontwikkeling.html">Eigen ontwikkeling</a></li>
+                                    <li><a href="./pages/borboleta-music.html">Borboleta music</a></li>
+                                    <li><a href="./pages/rm-sanitair.html">RM-sanitair</a></li>
+                                    <li><a href="./pages/mediavormgever.html">Mediavormgever</a></li>
+                                    <li><a href="./pages/meesterwerk-expo.html">Meesterwerk EXPO</a></li>
+                                    <li><a href="./pages/the-tikki-barber.html">The Tikki Barber</a></li>
+                                </ul>
+                            </details>
+                        </li>
+                    </ul>
+                </div>
+            </details>
 
-<ul class="mobile-projects-dropdown">
-<li><a href="./pages/eigen-ontwikkeling.html">Eigen ontwikkeling</a></li>
-<li><a href="./pages/borboleta-music.html">Borboleta music</a></li>
-<li><a href="./pages/rm-sanitair.html">RM-sanitair</a></li>
-<li><a href="./pages/mediavormgever.html">Mediavormgever</a></li>
-<li><a href="./pages/meesterwerk-expo.html">Meesterwerk EXPO</a></li>
-<li><a href="./pages/the-tikki-barber.html">The Tikki Barber</a></li>
-</ul>
-</details>
-</li>
-</ul>
-</div>
-</details>
-
-</nav>
-</div>
-
+        </nav>
+    </div>
 </header>
 
 <main>
-    <section class="reuse-bg-plain">
-        <div class="container">
 
-            <div class="content">
-            <div class="text-right">
-                <p>CREATIVE RAVE — CREATIVE PORTFOLIO</p>
+    <!-- Hero -->
+    <section class="home-hero">
+        <div class="container home-hero-layout">
+
+            <div class="home-hero-copy">
+                <p class="home-eyebrow">CREATIVE RAVE — CREATIVE PORTFOLIO</p>
+
                 <h1>Van idee naar beeld. Van beeld naar jouw verhaal.</h1>
-                <p>
-                  Van eerste idee tot eindresultaat. Ik geef jouw verhalen vorm met grafisch ontwerp, fotografie, video en content.
-                   Bekijk mijn werk en ontdek wat ik voor jouw idee kan betekenen.
-                </p>
-               
-                <a href="./pages/about.html" class="btn btn-pink" id="contact-me">Bespreek jou project</a>
-                <a href="./pages/projects.html" class="btn btn-white">Mijn werk</a>  
-                 </div>
 
-                <figure class="afbeelding-links">
-                    <img src="./images/Me.png" alt="Creative Rave">
-                </figure>
-             </div>
+                <p class="home-hero-description">
+                    Van eerste idee tot eindresultaat. Ik geef jouw verhalen vorm met
+                    grafisch ontwerp, fotografie, video en content. Bekijk mijn werk
+                    en ontdek wat ik voor jouw idee kan betekenen.
+                </p>
+
+                <div class="home-hero-actions">
+                    <a href="./pages/about.html" class="btn btn-pink" id="contact-me">
+                        Bespreek jou project
+                    </a>
+                    <a href="./pages/projects.html" class="btn btn-white">
+                        Mijn werk
+                    </a>
+                </div>
+            </div>
+
+            <figure class="home-hero-image">
+                <img src="./images/Me.png" alt="Creative Rave">
+            </figure>
+
+        </div>
     </section>
 
-    <section class="projecten-bg">
+    <!-- Projecten -->
+    <section class="projecten-bg home-projects" id="projecten">
         <div class="container">
-            <div class="project-content">
-                <h1>Mijn projecten</h1>
 
-                <h3>
-                   Van klantwerk tot eigen experimenten.
-                    Een selectie uit grafisch ontwerp,
-                    fotografie, video en mixed media.
-                </h3>
+            <div class="home-section-heading">
+                <p class="home-eyebrow">EEN SELECTIE UIT MIJN WERK</p>
+                <h2>Mijn projecten</h2>
+                <p>
+                    Van klantwerk tot eigen experimenten. Een selectie uit grafisch
+                    ontwerp, fotografie, video en mixed media.
+                </p>
             </div>
 
-            <div class="cards-display">
+            <div class="cards-display home-project-cards">
 
                 <article class="cards reveal">
-                    <div class="cards-images">
-                        <a href="./work-page/eigen-ontwikkeling.html">
-                            <img src="./images/Japan_Mock-up_Max.png" alt="Japan-poster | mock-up">
+                    <a class="home-card-image" href="./work-page/eigen-ontwikkeling.html">
+                        <img src="./images/Japan_Mock-up_Max.png" alt="Japan-poster, mock-up">
+                    </a>
+                    <div class="home-card-copy">
+                        <h3>Eigen ontwikkeling</h3>
+                        <p>In fotografie, grafisch ontwerp en mixed media.</p>
+                        <a class="home-text-link" href="./work-page/eigen-ontwikkeling.html">
+                            Bekijk project <span aria-hidden="true">→</span>
                         </a>
                     </div>
-
-                    <h3>Eigen ontwikkeling</h3>
-
-                    <p>In fotografie, grafisch ontwerp en mixed media.</p>
-                    
                 </article>
 
                 <article class="cards reveal">
-                    <div class="cards-images">
-                        <a href="./work-page/Borboleta-music.html">
-                            <img src="./images/Vistekaart_Andre.png" alt="Borboleta Music">
+                    <a class="home-card-image" href="./work-page/Borboleta-music.html">
+                        <img src="./images/Vistekaart_Andre.png" alt="Borboleta Music">
+                    </a>
+                    <div class="home-card-copy">
+                        <h3>Borboleta Music</h3>
+                        <p>Mijn werk als contentmaker bij Borboleta Music.</p>
+                        <a class="home-text-link" href="./work-page/Borboleta-music.html">
+                            Bekijk project <span aria-hidden="true">→</span>
                         </a>
                     </div>
-
-                    <h3>Borboleta Music</h3>
-
-                    <p>Mijn werk als contentmaker bij Borboleta Music.</p>
-
                 </article>
 
                 <article class="cards reveal">
-                    <div class="cards-images">
-                        <a href="./work-page/RM-Sanitiar.html">
-                            <img src="./images/Showroom-peak_bad.JPG" alt="Showroom RM-Sanitair">
+                    <a class="home-card-image" href="./work-page/RM-Sanitiar.html">
+                        <img src="./images/Showroom-peak_bad.JPG" alt="Showroom RM-Sanitair">
+                    </a>
+                    <div class="home-card-copy">
+                        <h3>RM-Sanitair</h3>
+                        <p>Stage in 2026: mijn werk in mixed media, grafisch ontwerp en fotografie.</p>
+                        <a class="home-text-link" href="./work-page/RM-Sanitiar.html">
+                            Bekijk project <span aria-hidden="true">→</span>
                         </a>
                     </div>
-
-                    <h3>RM-Sanitair</h3>
-
-                    <p>Stage in 2026: mijn werk in mixed media, grafisch ontwerp en fotografie.</p>
-
                 </article>
+
             </div>
 
-            <div class="align-center">
+            <div class="home-projects-action">
                 <a class="btn btn-white" href="./pages/projects.html">
                     Bekijk alle projecten
                 </a>
             </div>
-             
+
         </div>
 
-        <!-- FEATURED PROJECTS SLIDER -->
+        <!-- Uitgelicht werk: bestaande slider en JavaScript-ID's behouden -->
+        <div class="container">
+            <div class="featured-work">
 
-<div class="featured-work">
+                <div class="featured-heading">
+                    <div>
+                       
+                        <h3>Meer uit mijn portfolio</h3>
+                        <p>Een kijkje in mijn meest recente uitgelichte werk</p>
+                    </div>
 
-  <div class="featured-heading">
-    <div>
-      <h3>Uitgelicht werk</h3>
-      <p>Een kijkje in mijn meest recente werk</p>
-    </div>
+                    <div class="featured-controls">
+                        <button id="featuredPrev" type="button" aria-label="Vorig project">
+                            &#8592;
+                        </button>
+                        <button id="featuredNext" type="button" aria-label="Volgend project">
+                            &#8594;
+                        </button>
+                    </div>
+                </div>
 
-    <div class="featured-controls">
-      <button id="featuredPrev"
-              aria-label="Vorig project">
-        &#8592;
-      </button>
+                <div class="featured-track" id="featuredTrack">
 
-      <button id="featuredNext"
-              aria-label="Volgend project">
-        &#8594;
-      </button>
-    </div>
-  </div>
+                    <a href="./work-page/borboleta-music.html" class="featured-slide">
+                        <div class="featured-image">
+                            <img src="./images/borboleta in brazilie.jpeg" alt="Borboleta Music in Brazilië">
+                        </div>
+                        <div class="featured-info">
+                            <span class="project-type">Borboleta Music / 21-10-26</span>
+                            <h4>Borboleta Music in Brazilië</h4>
+                            <p>
+                                Find Calm is nu ook in brazilie. wat ik bijzonder vind gezien
+                                ik betrokken werd bij het maken van de content voor dit project.
+                                met enkele telefoontjes en appjes op afstand om het zo goed
+                                mogelijk op te leveren.
+                            </p>
+                            <span class="featured-link">
+                                Bekijk project <span aria-hidden="true">→</span>
+                            </span>
+                        </div>
+                    </a>
 
-  <div class="featured-track" id="featuredTrack">
+                    <a href="./work-page/Tikibarber.html" class="featured-slide">
+                        <div class="featured-image">
+                            <img src="./images/TheBarber_LIVE.jpeg" alt="The Tiki Barber LIVE">
+                        </div>
+                        <div class="featured-info">
+                            <span class="project-type">The tiki barber / 30-10-26</span>
+                            <h4>The tiki barber LIVE</h4>
+                            <p>
+                                Na een lange tijd sparren en het maken van wireframes, is het
+                                zover. In samenwerking met Max Nijenkamp, is de tiki baraber
+                                website Live gegaan.
+                            </p>
+                            <span class="featured-link">
+                                Bekijk project <span aria-hidden="true">→</span>
+                            </span>
+                        </div>
+                    </a>
 
+                    <a href="./work-page/Meesterwerk-mediavormgever.html" class="featured-slide">
+                        <div class="featured-image">
+                            <img src="./images/SONL-achterdeschermen.jpg" alt="Rebranding Suzuki Swift Owners Nederland">
+                        </div>
+                        <div class="featured-info">
+                            <span class="project-type">Meesterwerk / 6-10-26</span>
+                            <h4>Rebranding SONL</h4>
+                            <p>
+                                Voor de suzuki swift owners nederland heb ik rebraning gedaan
+                                van hun logo en huisstijl. Hierbij is er merchandise ontworpen
+                                en uiteraard een compleete huisstijl voor de club.
+                            </p>
+                            <span class="featured-link">
+                                Bekijk project <span aria-hidden="true">→</span>
+                            </span>
+                        </div>
+                    </a>
 
-    <a href="./work-page/borboleta-music.html" class="featured-slide">
+                </div>
 
-      <div class="featured-image">
-        <img src="./images/borboleta in brazilie.jpeg"
-             alt="Afbeelding van project één">
-      </div>
+                <div class="featured-footer">
+                    <span id="featuredCounter">01 / 03</span>
+                    <div class="featured-progress">
+                        <span id="featuredProgress"></span>
+                    </div>
+                    <button
+                        id="featuredPause"
+                        class="featured-pause"
+                        type="button"
+                        aria-label="Pauzeer automatische slider">
+                        Pauzeer
+                    </button>
+                </div>
 
-      <div class="featured-info">
-        <span class="project-type">
-          Borboleta Music / 21-10-26
-        </span>
-
-        <h4>Borboleta Music in Brazilië</h4>
-
-        <p>
-          Find Calm is nu ook in brazilie.
-          wat ik bijzonder vind gezien ik betrokken werd bij het maken van de content voor dit project.
-          met enkele telefoontjes en appjes op afstand om het zo goed mogelijk op te leveren.
-        </p>
-
-        <span class="featured-link">
-          Bekijk project <span>&#8594;</span>
-        </span>
-      </div>
-
-    </a>
-
-    <a href="./work-page/Tikibarber.html" class="featured-slide">
-
-      <div class="featured-image">
-        <img src="./images/TheBarber_LIVE.jpeg"
-             alt="Afbeelding van project twee">
-      </div>
-
-      <div class="featured-info">
-        <span class="project-type">
-          The tiki barber / 30-10-26
-        </span>
-
-        <h4>The tiki barber LIVE</h4>
-
-        <p>
-          Na een lange tijd sparren en het maken van wireframes, is het zover.
-          In samenwerking met Max Nijenkamp, is de tiki baraber website Live gegaan.
-        </p>
-
-        <span class="featured-link">
-          Bekijk project <span>&#8594;</span>
-        </span>
-      </div>
-
-    </a>
-
-
-    <a href="./work-page/Meesterwerk-mediavormgever.html" class="featured-slide">
-
-      <div class="featured-image">
-        <img src="./images/SONL-achterdeschermen.jpg"
-             alt="Afbeelding van project drie">
-      </div>
-
-      <div class="featured-info">
-        <span class="project-type">
-          Meesterwerk / 6-10-26
-        </span>
-
-        <h4>Rebranding SONL</h4>
-
-        <p>
-          Voor de suzuki swift owners nederland heb ik rebraning gedaan van hun logo en huisstijl.
-          Hierbij is er merchandise ontworpen en uiteraard een compleete huisstijl voor de club.
-        </p>
-
-        <span class="featured-link">
-          Bekijk project <span>&#8594;</span>
-        </span>
-      </div>
-
-    </a>
-
-  </div>
-
-  <div class="featured-footer">
-
-    <span id="featuredCounter">01 / 03</span>
-
-    <div class="featured-progress">
-      <span id="featuredProgress"></span>
-    </div>
-
-    <button id="featuredPause"
-            class="featured-pause"
-            aria-label="Pauzeer automatische slider">
-      Pauzeer
-    </button>
-  </div>
-</div>
+            </div>
+        </div>
     </section>
 
+    <!-- Over mij: de aangeleverde Home-about-CSS blijft van toepassing -->
     <section class="Home-about-bg">
         <div class="container">
             <div class="Home-about-content">
-                <h1>Over mij</h1>
+               
+                <h2>Over mij</h2>
 
                 <p>
-                    Ik pak ideeën met beide handen aan.
-
-                    Ik duik in een onderwerp,
-                    zoek uit hoe het werkt
-                    en maak er iets visueels van om het onder de knie te krijgen.
-
-                    Van mixed media tot grafisch ontwerp,
+                    Ik pak ideeën met beide handen aan. Ik duik in een onderwerp,
+                    zoek uit hoe het werkt en maak er iets visueels van om het
+                    onder de knie te krijgen. Van mixed media tot grafisch ontwerp,
                     fotografie en video.
-
                 </p>
-            
-                <div>
-                    <a href="./pages/about.html#over-mij">
-                        <button class="btn btn-pink">Lees meer over mij</button>
-                    </a>
-                </div>
+
+                <a class="btn btn-pink" href="./pages/about.html#over-mij">
+                    Lees meer over mij
+                </a>
             </div>
 
             <div class="Home-about-image">
                 <img src="./images/pfp_logo_1.png" alt="Creative Rave">
             </div>
-        
         </div>
     </section>
 
-    <section class=reuse-bg>
-        <div class="container">  
-            <div class="align-center">
-               <h2>Heb je een idee?</h2>
-               <h3>Laten we het samen maken.</h3>
+    <!-- Contact -->
+    <section class="reuse-bg home-contact">
+        <div class="container">
+            <div class="home-contact-content">
+                <p class="home-eyebrow">SAMENWERKEN?</p>
+                <h2>Heb je een idee?</h2>
+                <h3>Laten we het samen maken.</h3>
 
-               <button class="btn btn-white">
-               <a class= a href="./pages/about.html#contact-form">
+                <a class="btn btn-white" href="./pages/about.html#contact-form">
                     Neem contact op
-               </a>
-               </button>
+                </a>
             </div>
         </div>
     </section>
+
 </main>
 
 <footer class="footer">
@@ -345,19 +322,10 @@ Projecten
         <div class="footer-main">
             <div class="footer-navigation">
                 <h4>Navigatie</h4>
-
                 <ul>
-                    <li>
-                        <a href="index.html">Home</a>
-                    </li>
-
-                    <li>
-                        <a href="./pages/about.html">Over mij</a>
-                    </li>
-
-                    <li>
-                        <a href="./pages/projects.html">Projecten</a>
-                    </li>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./pages/about.html">Over mij</a></li>
+                    <li><a href="./pages/projects.html">Projecten</a></li>
                 </ul>
             </div>
 
@@ -370,30 +338,22 @@ Projecten
 
             <div class="contact-me">
                 <h4>Algemene informatie</h4>
-
                 <a class="a-contact" href="mailto:nl.creativerave@gmail.com">
-                <p>nl.creativerave@gmail.com</p>
+                    <p>nl.creativerave@gmail.com</p>
                 </a>
-
                 <p>Nederland</p>
             </div>
-
         </div>
 
         <div class="footer-bottom">
-            <p>
-                © 2026 Creative Rave | Alle rechten voorbehouden
-            </p>
+            <p>© 2026 Creative Rave | Alle rechten voorbehouden</p>
         </div>
 
     </div>
 </footer>
-    
+
+<script src="./Javascript/scroll-animations.js" defer></script>
+<script src="./Javascript/auto-scroll&pauze.js" defer></script>
+
 </body>
-
-<script src="Javascript/scroll-animations.js" defer></script>
-<script src="Javascript/auto-scroll&pauze.js" defer></script>
-
-
-
 </html>

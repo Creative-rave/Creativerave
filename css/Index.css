@@ -1,7 +1,417 @@
+/* =========================================================
+   INDEX.CSS
+   Homepage-specifieke vormgeving.
+   Main.css blijft de algemene stylesheet.
+   ========================================================= */
+
+/* HERO */
+
+.home-hero {
+    padding: clamp(45px, 8vw, 110px) 0;
+    overflow: hidden;
+}
+
+.home-hero-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(300px, 0.95fr);
+    align-items: center;
+    gap: clamp(35px, 7vw, 100px);
+}
+
+.home-hero-copy {
+    max-width: 700px;
+}
+
+.home-eyebrow {
+    margin-bottom: 16px;
+    color: var(--pink);
+    font-family: "Lato-Bold", sans-serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    line-height: 1.5;
+}
+
+.home-hero-copy h1 {
+    max-width: 750px;
+    margin-bottom: 25px;
+    font-size: clamp(42px, 6vw, 82px);
+    line-height: 1.03;
+    text-align: left;
+}
+
+.home-hero-description {
+    max-width: 610px;
+    color: var(--process-muted);
+    font-size: clamp(16px, 1.4vw, 19px);
+    line-height: 1.8;
+}
+
+.home-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.home-hero-actions .btn {
+    margin-top: 0;
+}
+
+.home-hero-image {
+    width: 100%;
+    max-width: 580px;
+    justify-self: end;
+    margin: 0;
+}
+
+.home-hero-image img {
+    display: block;
+    width: 100%;
+    max-height: 680px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 14px;
+}
+
+/* PROJECTEN */
+
+.home-projects {
+    padding-block: clamp(55px, 8vw, 100px);
+}
+
+.home-section-heading {
+    max-width: 780px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.home-section-heading h2 {
+    margin-bottom: 15px;
+    font-size: clamp(36px, 5vw, 64px);
+    line-height: 1.1;
+}
+
+.home-section-heading > p:last-child {
+    max-width: 700px;
+    margin: 0 auto;
+    color: var(--process-muted);
+}
+
+.home-project-cards {
+    align-items: stretch;
+    padding: 0;
+}
+
+.home-project-cards .cards {
+    align-items: stretch;
+    text-align: left;
+    border-radius: 12px;
+}
+
+.home-card-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+}
+
+.home-card-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.45s ease;
+}
+
+.home-card-image:hover img {
+    transform: scale(1.04);
+}
+
+.home-card-copy {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    padding: 24px;
+}
+
+.home-card-copy h3 {
+    margin: 0 0 8px;
+    font-size: clamp(20px, 2vw, 26px);
+}
+
+.home-card-copy p {
+    margin: 0;
+    color: #444;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.home-text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 22px;
+    color: var(--darkpink);
+    font-family: "Lato-Bold", sans-serif;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.home-text-link span {
+    transition: transform 0.2s ease;
+}
+
+.home-text-link:hover span {
+    transform: translateX(4px);
+}
+
+.home-projects-action {
+    margin-top: 32px;
+    text-align: center;
+}
+
+/* UITGELICHT WERK */
+
+.home-projects .featured-work {
+    margin: clamp(65px, 9vw, 110px) 0 0;
+}
+
+.featured-heading {
+    align-items: end;
+}
+
+.featured-heading .home-eyebrow {
+    margin-bottom: 8px;
+}
+
+.featured-heading h3 {
+    margin: 0 0 8px;
+    font-size: clamp(28px, 4vw, 42px);
+    line-height: 1.15;
+}
+
+.featured-heading p {
+    color: var(--process-muted);
+}
+
+.featured-controls button {
+    border-color: rgba(255, 255, 255, 0.4);
+    color: var(--white);
+}
+
+.featured-controls button:hover {
+    background: var(--pink);
+    border-color: var(--pink);
+    color: var(--white);
+}
+
+.featured-slide {
+    min-height: 390px;
+}
+
+.featured-image {
+    min-height: 390px;
+}
+
+.featured-info {
+    padding: clamp(25px, 4vw, 48px);
+}
+
+.featured-info h4 {
+    font-family: "Lato-Bold", sans-serif;
+    font-size: clamp(24px, 3vw, 38px);
+}
+
+.featured-info p {
+    color: #555;
+}
+
+.featured-link {
+    color: var(--darkpink);
+}
+
+.featured-footer {
+    color: var(--white);
+}
+
+#featuredCounter,
+.featured-pause {
+    color: var(--process-muted);
+}
+
+.featured-progress {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+#featuredProgress {
+    background: var(--pink);
+}
+
+/* CONTACT */
+
+.home-contact {
+    padding-block: clamp(55px, 8vw, 100px);
+}
+
+.home-contact-content {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.home-contact-content h2 {
+    margin-bottom: 10px;
+    font-size: clamp(36px, 5vw, 64px);
+}
+
+.home-contact-content h3 {
+    font-size: clamp(22px, 3vw, 34px);
+}
+
+/* FOCUS EN BEWEGING */
+
+.home-hero a:focus-visible,
+.home-card-copy a:focus-visible,
+.home-card-image:focus-visible {
+    outline: 3px solid var(--pink);
+    outline-offset: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .home-card-image img,
+    .home-text-link span {
+        transition: none;
+    }
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .home-hero-layout {
+        grid-template-columns: minmax(0, 1fr) minmax(250px, 0.8fr);
+        gap: 35px;
+    }
+
+    .home-hero-copy h1 {
+        font-size: clamp(38px, 6vw, 58px);
+    }
+
+    .featured-slide {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .featured-image {
+        min-height: 320px;
+    }
+}
+
+/* MOBIEL */
+
+@media (max-width: 700px) {
+    .home-hero {
+        padding: 35px 0 55px;
+    }
+
+    .home-hero-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .home-hero-copy {
+        text-align: center;
+    }
+
+    .home-hero-copy h1 {
+        max-width: 650px;
+        margin-inline: auto;
+        font-size: clamp(38px, 10vw, 58px);
+        text-align: center;
+    }
+
+    .home-hero-description {
+        margin-inline: auto;
+    }
+
+    .home-hero-actions {
+        justify-content: center;
+    }
+
+    .home-hero-image {
+        justify-self: center;
+        max-width: 460px;
+    }
+
+    .home-project-cards {
+        grid-template-columns: 1fr;
+        max-width: 520px;
+    }
+
+    .home-card-copy {
+        padding: 22px;
+    }
+
+    .featured-heading {
+        align-items: center;
+    }
+
+    .featured-heading h3 {
+        font-size: 26px;
+    }
+
+    .featured-slide {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-image {
+        height: 230px;
+        min-height: 0;
+    }
+
+    .featured-info {
+        padding: 23px;
+    }
+
+    .featured-info h4 {
+        font-size: 25px;
+    }
+
+    .featured-heading p {
+        max-width: 260px;
+    }
+}
+
+@media (max-width: 420px) {
+    .home-hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .home-hero-actions .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .featured-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .featured-controls {
+        align-self: flex-end;
+    }
+}
+
+/* =========================
+   OVER MIJ - oorspronkelijke styling
+========================= */
+
 .Home-about-bg {
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
-        url(../images/shooting_badkamer.jpg);
+        url("../images/shooting_badkamer.jpg");
 
     background-position: center;
     background-repeat: no-repeat;
@@ -20,9 +430,7 @@
     box-shadow: inset 0 0 8px 2px var(--black);
 }
 
-/* =========================
-   Home About - Desktop
-========================= */
+/* Desktop */
 
 .Home-about-bg .container {
     display: flex;
@@ -50,12 +458,9 @@
     border-radius: 10px;
 }
 
-/* =========================
-   Tablet
-========================= */
+/* Tablet */
 
 @media (min-width: 769px) and (max-width: 1024px) {
-
     .Home-about-bg {
         width: 92%;
         padding: 40px 30px;
@@ -82,12 +487,9 @@
     }
 }
 
-/* =========================
-   Mobiel
-========================= */
+/* Mobiel */
 
 @media (max-width: 768px) {
-
     .Home-about-bg {
         width: 92%;
         margin: 30px auto;
