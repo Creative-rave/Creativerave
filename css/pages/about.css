@@ -1,193 +1,513 @@
-.About-bg {
-    background-image:
-        linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
-        url(../../images/shooting_badkamer.jpg);
+/* =========================================================
+   ABOUT.CSS
+   Paginaspecifieke styling voor Over mij.
+   Main.css blijft ongewijzigd.
+   ========================================================= */
 
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-
-    padding: 50px 20px;
-    border-radius: 25px;
-    margin: 50px auto;
-    width: 90%;
-    max-width: 1400px;
-
-    border: 1px solid var(--darkblue);
-    backdrop-filter: blur(2px);
-    box-shadow: inset 0 0 8px 2px var(--black);
+body.about-page {
+    --about-panel: #2b2b30;
+    --about-line: rgba(255,255,255,.13);
+    --about-muted: rgba(255,255,255,.70);
+    background: #232326;
 }
 
-.About-bg .container {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 50px;
+body.about-page .site-header { padding: 14px 0; }
+body.about-page .site-nav {
+    border: 1px solid rgba(255,255,255,.18);
+    background: rgba(35,35,38,.78);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    box-shadow: 0 12px 35px rgba(0,0,0,.2), inset 0 1px 0 rgba(255,255,255,.08);
+}
+body.about-page .desktop-nav a:hover,
+body.about-page .desktop-projects summary:hover { color: #D36E70; }
+
+body.about-page .btn {
+    border-radius: 999px;
+    padding: 13px 22px;
+    font-family: "Lato-Bold", sans-serif;
+    text-decoration: none;
+}
+body.about-page .btn-pink,
+body.about-page .btn-submit {
+    background: #D36E70;
+    color: #fff;
+    border: 1px solid #D36E70;
+    box-shadow: 0 8px 24px rgba(211,110,112,.18);
+}
+body.about-page .btn-pink:hover,
+body.about-page .btn-submit:hover {
+    background: #592F33;
+    border-color: #D36E70;
+}
+body.about-page .btn-white {
+    background: rgba(255,255,255,.92);
+    color: #232326;
+    border: 1px solid rgba(255,255,255,.7);
+}
+body.about-page .btn-white:hover {
+    background: rgba(255,255,255,.12);
+    color: #fff;
+    border-color: rgba(255,255,255,.6);
 }
 
-.About-content {
-    flex: 1;
+/* Video-intro: dezelfde video en brede filmische presentatie behouden */
+body.about-page .about-film {
+    width: min(94%, 1500px);
+    margin: 18px auto 0;
 }
-
-.About-content p{
-    padding-bottom: 15px;
+body.about-page .about-film-frame {
+    position: relative;
+    min-height: 300px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,.17);
+    border-radius: 24px;
+    background: #17171a;
+    box-shadow: 0 25px 70px rgba(0,0,0,.28);
 }
-
-.About-content h2 {
-    padding: 20px 0px 0px 0px ;
-}
-
-.About-content h4{
-    padding-bottom: 20px;
-}
-
-
-.About-image {
-    flex: 1;
-    width: 100%;
-    max-width: 600px;
-    border-radius: 10px;
-        border: 1px solid #fff;
-    backdrop-filter: blur(2px);
-    box-shadow: inset 0 0 8px 2px var(--black);
-}
-
-.About-image img {
+body.about-page .about-film .responsive-video {
+    display: block;
     width: 100%;
     height: auto;
+    object-fit: cover;
+    object-position: center;
+}
+body.about-page .about-film-frame::after {
+    position: absolute;
+    inset: 45% 0 0;
+    content: "";
+    pointer-events: none;
+    background: linear-gradient(transparent, rgba(0,0,0,.55));
+}
+body.about-page .about-film-caption {
+    position: absolute;
+    z-index: 1;
+    left: clamp(22px, 5vw, 65px);
+    bottom: clamp(22px, 4vw, 48px);
+    color: #fff;
+}
+body.about-page .about-film-caption span {
+    color: #D36E70;
+    font: 11px "Lato-Bold", sans-serif;
+    letter-spacing: 2px;
+}
+body.about-page .about-film-caption p {
+    margin: 8px 0 0;
+    font-size: clamp(18px, 2.5vw, 28px);
+}
+
+/* Gedeelde typografie */
+body.about-page .about-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 18px;
+    color: #D36E70;
+    font: 11px/1.5 "Lato-Bold", sans-serif;
+    letter-spacing: 1.8px;
+}
+body.about-page .about-eyebrow span {
+    width: 25px;
+    height: 1px;
+    background: #7D94A2;
+}
+body.about-page h1 em,
+body.about-page h2 em {
+    color: #D36E70;
+    font-style: normal;
+}
+
+/* Intro boven het persoonlijke verhaal */
+body.about-page .about-intro {
+    padding: clamp(70px, 9vw, 120px) 0 clamp(55px, 7vw, 85px);
+}
+body.about-page .about-intro-grid {
+    display: grid;
+    grid-template-columns: .65fr 1.35fr;
+    gap: clamp(30px, 6vw, 85px);
+    align-items: start;
+}
+body.about-page .about-index {
+    color: rgba(255,255,255,.38);
+    font: 10px "Lato-Bold", sans-serif;
+    letter-spacing: 1.7px;
+}
+body.about-page .about-intro-copy h1 {
+    max-width: 900px;
+    margin: 0 0 25px;
+    font-size: clamp(38px, 5.5vw, 72px);
+    line-height: 1.04;
+    letter-spacing: -1.8px;
+}
+body.about-page .about-intro-copy > p {
+    max-width: 740px;
+    color: var(--about-muted);
+    font-size: clamp(16px, 1.3vw, 18px);
+    line-height: 1.85;
+}
+
+/* Persoonlijke sectie behoudt de oorspronkelijke achtergrond en tweekolomsopzet */
+body.about-page .about-profile-section { padding-bottom: clamp(55px, 8vw, 100px); }
+body.about-page .About-bg {
+    width: min(92%, 1400px);
+    margin: 0 auto;
+    padding: clamp(35px, 6vw, 75px);
+    border: 1px solid rgba(255,255,255,.14);
+    border-radius: 26px;
+    background:
+        linear-gradient(115deg, rgba(20,20,23,.94), rgba(35,35,38,.76)),
+        url("../../images/shooting_badkamer.jpg") center/cover no-repeat;
+    box-shadow: 0 25px 70px rgba(0,0,0,.22);
+}
+body.about-page .About-bg .container {
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    align-items: center;
+    gap: clamp(30px, 6vw, 75px);
+    width: 100%;
+}
+body.about-page .About-content h2 {
+    max-width: 650px;
+    margin: 0 0 16px;
+    padding: 0;
+    font-size: clamp(30px, 4vw, 50px);
+    line-height: 1.1;
+}
+body.about-page .About-content h4 {
+    margin: 0 0 24px;
+    padding: 0;
+    color: #fff;
+    font-size: 17px;
+}
+body.about-page .About-content h4 span {
+    color: #7D94A2;
+    font-weight: normal;
+}
+body.about-page .About-content p:not(.about-eyebrow) {
+    max-width: 650px;
+    padding: 0;
+    margin: 0 0 15px;
+    color: var(--about-muted);
+    font-size: 15px;
+    line-height: 1.85;
+}
+body.about-page .About-content .btn { display: inline-flex; margin-top: 15px; }
+body.about-page .About-image {
     display: block;
-}
-
-
-/* =========================
-   Formulier   
-========================= */
-.contact-container {
     width: 100%;
-    max-width: 600px;
-    padding: 50px;
-    background-color: var(--darkpink);
-    border: 2px solid var(--pink);
-    border-radius: 10px;
-    margin: 50px auto 0;
-    box-sizing: border-box;
+    max-width: 520px;
+    margin: 0;
+    padding: 9px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 20px;
+    background: rgba(255,255,255,.06);
+    box-shadow: 0 20px 55px rgba(0,0,0,.28);
 }
-
-.contact-container h2 {
-    text-align: center;
-    margin-bottom: 20px;
-}
-
-.contact-container p {
-    text-align: center;
-    margin-bottom: 30px;
-}
-
-.form-group {
-    margin-bottom: 15px;
-}
-
-.label {
-    padding-bottom: 5px;
-}
-
-input,
-textarea {
+body.about-page .About-image img {
+    display: block;
     width: 100%;
-    padding: 10px;
-    border: none;
-    border-radius: 5px;
-    font-size: var(--text-P);
-    box-sizing: border-box;
+    height: auto;
+    border-radius: 13px;
+}
+body.about-page .About-image figcaption {
+    padding: 12px 8px 4px;
+    color: rgba(255,255,255,.58);
+    font-size: 11px;
 }
 
-input:focus,
-textarea:focus {
+/* Diensten */
+body.about-page .about-services {
+    padding: clamp(70px, 9vw, 115px) 0;
+    border-top: 1px solid var(--about-line);
+    border-bottom: 1px solid var(--about-line);
+    background: #29292e;
+}
+body.about-page .about-section-heading {
+    max-width: 760px;
+    margin-bottom: 35px;
+}
+body.about-page .about-section-heading h2 {
+    margin: 0 0 15px;
+    font-size: clamp(34px, 4.7vw, 58px);
+    line-height: 1.08;
+}
+body.about-page .about-section-heading > p:not(.about-eyebrow) {
+    max-width: 620px;
+    color: var(--about-muted);
+    line-height: 1.8;
+}
+body.about-page .about-service-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+}
+body.about-page .about-service-card {
+    min-height: 205px;
+    padding: 25px 22px;
+    border: 1px solid rgba(255,255,255,.1);
+    border-radius: 16px;
+    background: rgba(255,255,255,.035);
+    transition: transform .25s ease, border-color .25s ease, background .25s ease;
+}
+body.about-page .about-service-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(211,110,112,.45);
+    background: rgba(255,255,255,.055);
+}
+body.about-page .about-service-card > span {
+    color: #7D94A2;
+    font: 11px "Lato-Bold", sans-serif;
+    letter-spacing: 1.5px;
+}
+body.about-page .about-service-card h3 {
+    margin: 30px 0 10px;
+    font-size: 20px;
+}
+body.about-page .about-service-card p {
+    margin: 0;
+    color: var(--about-muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Projecten: sluit aan op de lichte projectkaarten van de homepage */
+body.about-page .about-projects {
+    padding: clamp(70px, 9vw, 115px) 0;
+}
+body.about-page .about-project-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+    max-width: none;
+}
+body.about-page .about-project-heading > p {
+    max-width: 390px;
+    margin-bottom: 5px;
+}
+body.about-page .about-project-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+    padding: 0;
+}
+body.about-page .about-project-cards .cards {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 18px;
+    background: #f3f1ef;
+    text-align: left;
+    box-shadow: 0 15px 40px rgba(0,0,0,.14);
+}
+body.about-page .about-project-image {
+    display: block;
+    aspect-ratio: 1.22 / 1;
+    overflow: hidden;
+    background: #ddd;
+}
+body.about-page .about-project-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+body.about-page .about-project-image:hover img { transform: scale(1.045); }
+body.about-page .about-project-copy {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 23px;
+}
+body.about-page .about-project-copy > span {
+    margin-bottom: 12px;
+    color: #80585a;
+    font: 9px "Lato-Bold", sans-serif;
+    letter-spacing: 1.2px;
+}
+body.about-page .about-project-copy h3 {
+    margin: 0 0 9px;
+    color: #232326;
+    font-size: 22px;
+}
+body.about-page .about-project-copy p {
+    margin: 0;
+    color: #55545a;
+    font-size: 14px;
+    line-height: 1.7;
+}
+body.about-page .about-project-link {
+    display: inline-flex;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 20px;
+    color: #592F33;
+    font: 13px "Lato-Bold", sans-serif;
+    text-decoration: none;
+}
+body.about-page .about-project-action { margin-top: 32px; text-align: center; }
+
+/* Contact en sociale links */
+body.about-page .about-contact-section {
+    padding: clamp(70px, 9vw, 115px) 0;
+    border-top: 1px solid var(--about-line);
+    background: linear-gradient(135deg, #2b2b30, #232326);
+}
+body.about-page .about-contact-layout {
+    display: grid;
+    grid-template-columns: 1fr minmax(320px, .85fr);
+    gap: clamp(35px, 7vw, 100px);
+    align-items: start;
+}
+body.about-page .about-contact-copy h2 {
+    max-width: 620px;
+    margin: 0 0 20px;
+    font-size: clamp(36px, 5vw, 62px);
+    line-height: 1.06;
+}
+body.about-page .about-contact-copy > p:not(.about-eyebrow) {
+    max-width: 550px;
+    color: var(--about-muted);
+    line-height: 1.8;
+}
+body.about-page .about-socials {
+    display: flex;
+    flex-direction: column;
+    max-width: 480px;
+    margin-top: 35px;
+    border-top: 1px solid var(--about-line);
+}
+body.about-page .about-socials a {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px 2px;
+    border-bottom: 1px solid var(--about-line);
+    color: #fff;
+    font: 13px "Lato-Bold", sans-serif;
+    text-decoration: none;
+}
+body.about-page .about-socials a span {
+    color: #7D94A2;
+    font-family: "Lato-Regular", sans-serif;
+    text-align: right;
+}
+body.about-page .about-socials a:hover span { color: #D36E70; }
+
+body.about-page .contact-container {
+    width: 100%;
+    max-width: 560px;
+    margin: 0;
+    padding: clamp(25px, 4vw, 40px);
+    box-sizing: border-box;
+    border: 1px solid rgba(255,255,255,.16);
+    border-radius: 20px;
+    background: rgba(255,255,255,.055);
+    box-shadow: 0 20px 55px rgba(0,0,0,.2), inset 0 1px 0 rgba(255,255,255,.06);
+    backdrop-filter: blur(14px);
+}
+body.about-page .contact-container h2 {
+    margin: 0 0 9px;
+    color: #fff;
+    font-size: 27px;
+    text-align: left;
+}
+body.about-page .contact-container > p {
+    margin: 0 0 25px;
+    color: var(--about-muted);
+    font-size: 14px;
+    line-height: 1.7;
+    text-align: left;
+}
+body.about-page .contact-container .form-group { margin-bottom: 17px; }
+body.about-page .contact-container label {
+    display: block;
+    margin-bottom: 7px;
+    color: rgba(255,255,255,.85);
+    font: 12px "Lato-Bold", sans-serif;
+}
+body.about-page .contact-container input,
+body.about-page .contact-container textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 9px;
     outline: none;
-    box-shadow: 0 0 5px var(--pink);
+    background: rgba(15,15,18,.48);
+    color: #fff;
+    font: 14px "Lato-Regular", sans-serif;
+    box-sizing: border-box;
 }
-
-textarea {
-    resize: vertical;
-    min-height: 100px;
+body.about-page .contact-container input::placeholder,
+body.about-page .contact-container textarea::placeholder { color: rgba(255,255,255,.4); }
+body.about-page .contact-container input:focus,
+body.about-page .contact-container textarea:focus {
+    border-color: #D36E70;
+    box-shadow: 0 0 0 3px rgba(211,110,112,.13);
 }
+body.about-page .contact-container textarea { min-height: 130px; resize: vertical; }
+body.about-page .contact-container .btn-submit { cursor: pointer; }
 
-/* =========================
-   Media Queries
-========================= */
-
-@media (max-width: 768px) {
- /* About */
-    .About-bg {
-        width: 92%;
-        margin: 30px auto;
-        padding: 40px 20px;
-        border-radius: 20px;
-    }
-
-    .About-bg .container {
-        flex-direction: column;
-        text-align: center;
-        gap: 30px;
-    }
-
-    .About-content,
-    .About-image {
-        width: 100%;
-        max-width: 600px;
-    }
-
-     .contact-container {
-        width: calc(100% - 30px);
-        padding: 30px 20px;
-        margin: 30px auto 0;
-    }
-
-    .contact-container h2 {
-        margin-bottom: 15px;
-    }
-
-    .contact-container p {
-        margin-bottom: 25px;
-    }
-
-    input,
-    textarea {
-        font-size: 16px;
-    }
+/* Focus en beweging */
+body.about-page a:focus-visible,
+body.about-page button:focus-visible,
+body.about-page input:focus-visible,
+body.about-page textarea:focus-visible {
+    outline: 2px solid #D36E70;
+    outline-offset: 4px;
 }
+body.about-page .footer { margin-top: 0; }
 
-/* =========================
-   Tablet
-========================= */
-@media (min-width: 769px) and (max-width: 1024px) {
-
-    .About-bg {
-        width: 92%;
-        padding: 40px 30px;
-        margin: 30px auto;
-        box-sizing: border-box;
-    }
-
-    .About-bg .container {
-        flex-direction: column;
-        align-items: center;
-        gap: 30px;
-    }
-
-    .About-content {
-        width: 100%;
-        max-width: 800px;
-        flex: none;
-    }
-
-    .About-image {
-        width: 100%;
-        max-width: 600px;
-        flex: none;
-    }
-
-    .About-content h2 {
-        padding-top: 10px;
+@media (max-width: 900px) {
+    body.about-page .about-intro-grid { grid-template-columns: .45fr 1.55fr; gap: 25px; }
+    body.about-page .About-bg .container { grid-template-columns: 1fr 1fr; gap: 28px; }
+    body.about-page .about-service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    body.about-page .about-project-cards { gap: 15px; }
+    body.about-page .about-project-copy { padding: 18px; }
+    body.about-page .about-contact-layout { grid-template-columns: 1fr 1fr; gap: 30px; }
+}
+@media (max-width: 700px) {
+    body.about-page .site-header { padding: 8px 0; }
+    body.about-page .about-film { width: 92%; margin-top: 8px; }
+    body.about-page .about-film-frame { border-radius: 17px; }
+    body.about-page .about-film .responsive-video { height: clamp(240px, 68vw, 420px); }
+    body.about-page .about-intro { padding: 60px 0 45px; }
+    body.about-page .about-intro-grid { grid-template-columns: 1fr; gap: 12px; }
+    body.about-page .about-index { display: none; }
+    body.about-page .about-intro-copy h1 { font-size: clamp(37px, 10vw, 54px); letter-spacing: -1px; }
+    body.about-page .about-profile-section { padding-bottom: 60px; }
+    body.about-page .About-bg { width: 92%; padding: 30px 22px; border-radius: 20px; }
+    body.about-page .About-bg .container { grid-template-columns: 1fr; gap: 25px; text-align: left; }
+    body.about-page .About-image { justify-self: center; max-width: 460px; }
+    body.about-page .about-services,
+    body.about-page .about-projects,
+    body.about-page .about-contact-section { padding: 65px 0; }
+    body.about-page .about-project-heading { align-items: flex-start; flex-direction: column; gap: 12px; }
+    body.about-page .about-project-cards { grid-template-columns: 1fr; max-width: 520px; margin: 0 auto; }
+    body.about-page .about-project-image { aspect-ratio: 1.35 / 1; }
+    body.about-page .about-contact-layout { grid-template-columns: 1fr; gap: 35px; }
+    body.about-page .contact-container { max-width: none; padding: 27px 22px; }
+}
+@media (max-width: 420px) {
+    body.about-page .about-service-grid { grid-template-columns: 1fr; }
+    body.about-page .about-service-card { min-height: auto; }
+    body.about-page .about-service-card h3 { margin-top: 18px; }
+    body.about-page .about-socials a { flex-direction: column; gap: 5px; }
+    body.about-page .about-socials a span { text-align: left; }
+}
+@media (prefers-reduced-motion: reduce) {
+    body.about-page *,
+    body.about-page *::before,
+    body.about-page *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
     }
 }

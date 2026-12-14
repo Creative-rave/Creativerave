@@ -3,297 +3,272 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/pages/about.css">
     <link rel="stylesheet" href="../css/Main.css">
+    <link rel="stylesheet" href="../css/pages/about.css">
     <link rel="icon" type="image/x-icon" href="../favicon-upscaled.ico">
     <title>Over mij | Creative Rave</title>
 </head>
-<body>
+<body class="about-page">
+
 <header class="site-header">
     <div class="header-container">
         <nav class="site-nav" aria-label="Hoofdnavigatie">
+            <a class="site-logo" href="../index.html" aria-label="Creative Rave, home">
+                <img src="../images/OwnLOGO-1.png" alt="Creative Rave">
+            </a>
 
+            <ul class="desktop-nav">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="./about.html" aria-current="page">Over mij</a></li>
+                <li>
+                    <details class="desktop-projects">
+                        <summary>Projecten <span class="menu-arrow" aria-hidden="true">▾</span></summary>
+                        <ul class="desktop-projects-dropdown">
+                            <li><a href="../work-page/eigen-ontwikkeling.html">Eigen ontwikkeling</a></li>
+                            <li><a href="../work-page/Borboleta-music.html">Borboleta music</a></li>
+                            <li><a href="../work-page/RM-sanitair.html">RM-sanitair</a></li>
+                            <li><a href="../work-page/Studie-mediavormgever.html">Mediavormgever</a></li>
+                            <li><a href="../work-page/Meesterwerk-mediavormgever.html">Meesterwerk EXPO</a></li>
+                            <li><a href="../work-page/Tikibarber.html">The Tiki Barber</a></li>
+                        </ul>
+                    </details>
+                </li>
+            </ul>
 
-<a class="site-logo" href="../index.html" aria-label="Creative Rave, home">
-<img src="../images/OwnLOGO-1.png" alt="Creative Rave">
-</a>
-
-<!-- Desktopnavigatie -->
-<ul class="desktop-nav">
-<li><a href="../index.html">Home</a></li>
-<li><a href="./about.html">Over mij</a></li>
-<li>
-<details class="desktop-projects">
-<summary>
-Projecten
-<span class="menu-arrow" aria-hidden="true">▾</span>
-</summary>
-
-<ul class="desktop-projects-dropdown">
-<li><a href="../work-page/eigen-ontwikkeling.html">Eigen ontwikkeling</a></li>
-<li><a href="../work-page/Borboleta-music.html">Borboleta music</a></li>
-<li><a href="../work-page/RM-sanitair.html">RM-sanitair</a></li>
-<li><a href="../work-page/Studie-mediavormgever.html">Mediavormgever</a></li>
-<li><a href="../work-page/Meesterwerk-mediavormgever.html">Meesterwerk EXPO</a></li>
-<li><a href="../work-page/Tikibarber.html">The Tiki Barber</a></li>
-</ul>
-</details>
-</li>
-</ul>
-
-<!-- Mobiele navigatie -->
-<details class="mobile-nav">
-<summary class="mobile-nav-toggle"
-         aria-label="Navigatiemenu openen of sluiten">
-<span></span>
-<span></span>
-<span></span>
-</summary>
-
-<div class="mobile-nav-panel">
-<ul class="mobile-nav-links">
-<li><a href="../index.html">Home</a></li>
-<li><a href="./about.html">Over mij</a></li>
-<li>
-<details class="mobile-projects">
-<summary>
-Projecten
-<span class="menu-arrow" aria-hidden="true">▾</span>
-</summary>
-
-<ul class="mobile-projects-dropdown">
-<li><a href="../work-page/eigen-ontwikkeling.html">Eigen ontwikkeling</a></li>
-<li><a href="../work-page/Borboleta-music.html">Borboleta music</a></li>
-<li><a href="../work-page/RM-sanitair.html">RM-sanitair</a></li>
-<li><a href="../work-page/Studie-mediavormgever.html">Mediavormgever</a></li>
-<li><a href="../work-page/Meesterwerk-mediavormgever.html">Meesterwerk EXPO</a></li>
-<li><a href="../work-page/Tikibarber.html">The Tiki Barber</a></li>
-</ul>
-</details>
-</li>
-</ul>
-</div>
-</details>
-
-</nav>
-</div>
-
+            <details class="mobile-nav">
+                <summary class="mobile-nav-toggle" aria-label="Navigatiemenu openen of sluiten">
+                    <span></span><span></span><span></span>
+                </summary>
+                <div class="mobile-nav-panel">
+                    <ul class="mobile-nav-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="./about.html" aria-current="page">Over mij</a></li>
+                        <li>
+                            <details class="mobile-projects">
+                                <summary>Projecten <span class="menu-arrow" aria-hidden="true">▾</span></summary>
+                                <ul class="mobile-projects-dropdown">
+                                    <li><a href="../work-page/eigen-ontwikkeling.html">Eigen ontwikkeling</a></li>
+                                    <li><a href="../work-page/Borboleta-music.html">Borboleta music</a></li>
+                                    <li><a href="../work-page/RM-sanitair.html">RM-sanitair</a></li>
+                                    <li><a href="../work-page/Studie-mediavormgever.html">Mediavormgever</a></li>
+                                    <li><a href="../work-page/Meesterwerk-mediavormgever.html">Meesterwerk EXPO</a></li>
+                                    <li><a href="../work-page/Tikibarber.html">The Tiki Barber</a></li>
+                                </ul>
+                            </details>
+                        </li>
+                    </ul>
+                </div>
+            </details>
+        </nav>
+    </div>
 </header>
 
 <main>
-
-    <section>
-        <video class="responsive-video" autoplay muted loop playsinline>
-            <source src="../videos/Aboutme_pf.mp4" type="video/mp4">
-        </video>
+    <!-- De bestaande video blijft behouden -->
+    <section class="about-film" aria-label="Introductievideo">
+        <div class="about-film-frame">
+            <video class="responsive-video" autoplay muted loop playsinline preload="metadata">
+                <source src="../videos/Aboutme_pf.mp4" type="video/mp4">
+                Je browser ondersteunt deze video niet.
+            </video>
+        </div>
     </section>
-        
-    <section id="over-mij">
+
+    <section class="about-intro" id="over-mij">
+        <div class="container">
+
+            <div class="about-intro-copy">
+                <h1>Van idee naar beeld. <em>Van beeld naar jouw verhaal.</em></h1>
+                <p>
+                    Ik ben Chanique Rave, het gezicht achter Creative Rave.
+                    Ik houd me graag bezig met mixed media, fotografie, videografie
+                    en grafisch ontwerp. Ik vind het interessant om ideeën te
+                    onderzoeken en ze om te zetten naar een visueel resultaat.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-profile-section">
         <div class="About-bg reveal">
             <div class="container">
-
                 <div class="About-content">
-                    <h3>Van idee naar beeld, van beeld naar jouw verhaal.</h3>
-                    <h2>Ik ben Creative Rave</h2>
-                    <h4>aka, Chanique Rave</h4>
+                    <h2>Nieuwsgierig van nature. <em>Creatief in uitvoering.</em></h2>
+                    <h4>Chanique Rave <span>· Creative Rave</span></h4>
                     <p>
-                     Met plezier houd ik me bezig met mixed media, zoals fotografie, videografie en grafisch ontwerp.
-                      Dit doe ik niet alleen voor opdrachten, maar ook graag in mijn vrije tijd, bijvoorbeeld na werktijd.
+                        Ik haal graag het beste uit een idee. Ook onbekende onderwerpen
+                        pak ik aan: ik verdiep me erin, onderzoek hoe iets werkt en
+                        leer wat nodig is om het zelf uit te voeren.
                     </p>
-
                     <p>
-                         Ik haal graag het beste uit alles. Ook onbekende onderwerpen pak ik vol enthousiasme aan. Ik verdiep me erin totdat ik het begrijp én het zelf kan uitvoeren.
+                        Als ik aan een project werk, wil ik het zorgvuldig afronden.
+                        Ik let op de details en neem de tijd om keuzes te maken die
+                        het eindresultaat sterker maken. Die werkwijze neem ik mee
+                        in iedere opdracht.
                     </p>
-
                     <p>
-                          Wanneer ik ergens mee bezig ben, wil ik het graag goed afronden.
-                          Soms betekent dat dat ik er net wat langer mee bezig ben, omdat ik vind dat de details uiteindelijk het verschil maken.
-                           Dat neem ik mee in iedere opdracht.
+                        Of het nu gaat om een grafisch ontwerp, branding, fotografie
+                        of video: ik denk graag mee over hoe een verhaal helder en
+                        herkenbaar in beeld gebracht kan worden.
                     </p>
+                    <a class="btn btn-pink" href="#contact-form">Vertel me over je idee <span aria-hidden="true">↗</span></a>
                 </div>
+                <figure class="About-image">
+                    <img src="../images/Proces-images/Me-2.jpg" alt="Chanique Rave, Creative Rave">
+                    <figcaption>Chanique Rave · Creative Rave</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
 
+    <section class="about-services">
+        <div class="container">
+            <div class="about-section-heading">
+                <p class="about-eyebrow"><span></span> WAT IK DOE</p>
+                <h2>Verschillende disciplines. <em>Eén creatief verhaal.</em></h2>
+                <p>Van een eerste idee tot de visuele uitwerking. Dit zijn de gebieden waarin ik werk.</p>
+            </div>
+            <div class="about-service-grid">
+                <article class="about-service-card">
+                    <span>01</span>
+                    <h3>Fotografie</h3>
+                    <p>Beelden die verhalen vertellen, of het nu gaat om voertuigen, ruimtes of mensen.</p>
+                </article>
+                <article class="about-service-card">
+                    <span>02</span>
+                    <h3>Grafisch ontwerp</h3>
+                    <p>Ontwerpen waarin beeld, typografie en vorm elkaar versterken.</p>
+                </article>
+                <article class="about-service-card">
+                    <span>03</span>
+                    <h3>Branding</h3>
+                    <p>Een herkenbare uitstraling die past bij het verhaal en karakter van een merk.</p>
+                </article>
+                <article class="about-service-card">
+                    <span>04</span>
+                    <h3>Video & motion</h3>
+                    <p>Beweging en beeld inzetten om een boodschap op een levendige manier over te brengen.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-projects">
+        <div class="container">
+            <div class="about-section-heading">
                 <div>
-                    <img class="About-image" src="../images/Proces-images/Me-2.jpg" alt="Dit ben ik">
+                    <h2>Benieuwd wat ik <em>maak?</em></h2>
                 </div>
-
+                <p>Bekijk een aantal projecten waarin verschillende disciplines en ideeën samenkomen.</p>
             </div>
-        </div>
-    </section>
 
-    <section>
-        <div class="projecten-bg">
-            
-            <div class="container">
-                <div class="project-content">
-                    <h3>Benieuwd wat ik kan maken?</h3>
-                    <h2>Bekijk mijn projecten</h2>
-
-                     <div class="cards-display">
-
+            <div class="cards-display about-project-cards">
                 <article class="cards reveal">
-                    <div class="cards-images">
-                        <a href="../work-page/eigen-ontwikkeling.html">
-                            <img src="../images/Japan_Mock-up_Max.png" alt="Japan-poster | mock-up">
-                        </a>
-                    </div>
-
-                    <h3>Eigen ontwikkeling</h3>
-
-                    <p>In fotografie, grafisch ontwerp en mixed media.</p>
-                    
-                </article>
-
-                <article class="cards reveal">
-                    <div class="cards-images">
-                        <a href="../work-page/Borboleta-music.html">
-                            <img src="../images/Vistekaart_Andre.png" alt="Borboleta Music">
-                        </a>
-                    </div>
-
-                    <h3>Borboleta Music</h3>
-
-                    <p>Mijn werk als contentmaker bij Borboleta Music.</p>
-
-                </article>
-
-                <article class="cards reveal">
-                    <div class="cards-images">
-                        <a href="../work-page/RM-Sanitiar.html">
-                            <img src="../images/Showroom-peak_bad.JPG" alt="Showroom RM-Sanitair">
-                        </a>
-                    </div>
-
-                    <h3>RM-Sanitair</h3>
-
-                    <p>Stage in 2026: mijn werk in mixed media, grafisch ontwerp en fotografie.</p>
-
-                </article>
-            </div>
-                    <a class="btn btn-white" href="projects.html">
-                        Naar het projectenoverzicht
+                    <a class="about-project-image" href="../work-page/eigen-ontwikkeling.html">
+                        <img src="../images/Japan_Mock-up_Max.png" alt="Japan-poster, mock-up">
                     </a>
-                </div> 
+                    <div class="about-project-copy">
+                        <span>FOTOGRAFIE · GRAFISCH ONTWERP · MIXED MEDIA</span>
+                        <h3>Eigen ontwikkeling</h3>
+                        <p>Experimenten en eigen werk in fotografie, grafisch ontwerp en mixed media.</p>
+                        <a class="about-project-link" href="../work-page/eigen-ontwikkeling.html">Bekijk project <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+                <article class="cards reveal">
+                    <a class="about-project-image" href="../work-page/Borboleta-music.html">
+                        <img src="../images/Vistekaart_Andre.png" alt="Borboleta Music">
+                    </a>
+                    <div class="about-project-copy">
+                        <span>CONTENT · BRANDING</span>
+                        <h3>Borboleta Music</h3>
+                        <p>Mijn werk als contentmaker bij Borboleta Music.</p>
+                        <a class="about-project-link" href="../work-page/Borboleta-music.html">Bekijk project <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+                <article class="cards reveal">
+                    <a class="about-project-image" href="../work-page/RM-Sanitiar.html">
+                        <img src="../images/Showroom-peak_bad.JPG" alt="Showroom RM-Sanitair">
+                    </a>
+                    <div class="about-project-copy">
+                        <span>FOTOGRAFIE · GRAFISCH ONTWERP · MIXED MEDIA</span>
+                        <h3>RM-Sanitair</h3>
+                        <p>Werk uit mijn stage in 2026, met mixed media, grafisch ontwerp en fotografie.</p>
+                        <a class="about-project-link" href="../work-page/RM-Sanitiar.html">Bekijk project <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
             </div>
-            
+
+            <div class="about-project-action">
+                <a class="btn btn-white" href="./projects.html">Bekijk alle projecten <span aria-hidden="true">↗</span></a>
+            </div>
         </div>
     </section>
 
-    <section id="contact-me">
+    <section class="about-contact-section" id="contact-me">
+        <div class="container about-contact-layout">
+            <div class="about-contact-copy">
        
-            <div class="container">
-                <div class="contact-container align-center">
-                <h2>Contact</h2>
+                <h2>Heb je een idee? <em>Ik denk graag mee.</em></h2>
+                <p>Heb je een vraag of wil je sparren over een project? Stuur me een bericht. Dan kijken we samen wat er mogelijk is.</p>
+                <div class="about-socials">
+                    <a href="https://www.linkedin.com/in/chaniquerave/" target="_blank" rel="noopener noreferrer">LinkedIn <span>Chanique Rave ↗</span></a>
+                    <a href="https://www.instagram.com/creative_rave/" target="_blank" rel="noopener noreferrer">Instagram <span>Creative Rave ↗</span></a>
+                    <a href="https://www.facebook.com/profile.php?id=61584569592940" target="_blank" rel="noopener noreferrer">Facebook <span>Chanique Rave ↗</span></a>
+                </div>
+            </div>
 
-                <p>
-                    Heb je vragen of wil je contact met mij opnemen?
-                    Schroom dan niet om contact met mij op te nemen.
-                </p>
-
+            <div class="contact-container">
+                <h2>Stuur een bericht</h2>
+                <p>Vertel kort waar je hulp bij zoekt of wat je idee is.</p>
                 <form id="contact-form">
                     <div class="form-group">
-                        <label for="name">Naam:</label>
-                        <input type="text" id="name" name="name" placeholder="Voer je naam in" required>
+                        <label for="name">Naam</label>
+                        <input type="text" id="name" name="name" placeholder="Je naam" autocomplete="name" required>
                     </div>
                     <div class="form-group">
-                        <label for="email">E-mail:</label>
-                        <input type="email" id="email" name="email" placeholder="jouwnaam@example.com" required>
+                        <label for="email">E-mailadres</label>
+                        <input type="email" id="email" name="email" placeholder="jij@voorbeeld.nl" autocomplete="email" required>
                     </div>
                     <div class="form-group">
-                        <label for="message">Bericht:</label>
-                        <textarea id="message" name="message" placeholder="Typ hier je bericht..." required></textarea>
+                        <label for="message">Je bericht</label>
+                        <textarea id="message" name="message" placeholder="Vertel me over je idee..." required></textarea>
                     </div>
-
-                    <button type="submit" class="btn btn-submit">
-                       Verstuur
-                    </button>
+                    <button type="submit" class="btn btn-submit">Verstuur bericht <span aria-hidden="true">↗</span></button>
                 </form>
-                </div>
-               
-
-                <div class="connect">
-                <h2>Connecten op sociale media</h2>
-                <ul class="socials-connect">
-                    <li>
-                        <a href="https://www.linkedin.com/in/chaniquerave/">
-                            <span class="socials-kanaal">LinkedIn</span>
-                            <span class="socials-naam">Chanique Rave</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="https://www.instagram.com/creative_rave/">
-                            <span class="socials-kanaal">Instagram</span>
-                            <span class="socials-naam">Creative Rave</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="https://www.facebook.com/profile.php?id=61584569592940">
-                            <span class="socials-kanaal">Facebook</span>
-                            <span class="socials-naam">Chanique Rave</span>
-                        </a>
-                    </li>
-                </ul>
-
             </div>
         </div>
     </section>
-
 </main>
 
 <footer class="footer">
     <div class="container">
-
         <div class="footer-main">
             <div class="footer-navigation">
                 <h4>Navigatie</h4>
-
                 <ul>
-                    <li>
-                        <a href="index.html">Home</a>
-                    </li>
-
-                    <li>
-                        <a href="./pages/about.html">Over mij</a>
-                    </li>
-
-                    <li>
-                        <a href="./pages/projects.html">Projecten</a>
-                    </li>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="./about.html">Over mij</a></li>
+                    <li><a href="./projects.html">Projecten</a></li>
                 </ul>
             </div>
-
             <div class="footer-logo">
-                <img
-                    class="logo-big"
-                    src="../images/OwnLOGO-1.2- fully B&W_White.png"
-                    alt="Logo Creative Rave">
+                <img class="logo-big" src="../images/OwnLOGO-1.2- fully B&W_White.png" alt="Logo Creative Rave">
             </div>
-
             <div class="contact-me">
                 <h4>Algemene informatie</h4>
-
-                <a class="a-contact" href="mailto:nl.creativerave@gmail.com">
-                <p>nl.creativerave@gmail.com</p>
-                </a>
-
+                <a class="a-contact" href="mailto:nl.creativerave@gmail.com"><p>nl.creativerave@gmail.com</p></a>
                 <p>Nederland</p>
             </div>
-
         </div>
-
         <div class="footer-bottom">
-            <p>
-                © 2026 Creative Rave | Alle rechten voorbehouden
-            </p>
+            <p>© 2026 Creative Rave | Alle rechten voorbehouden</p>
         </div>
-
     </div>
 </footer>
-    
-</body>
+
 <script src="../Javascript/scroll-animations.js" defer></script>
 <script src="../Javascript/contact-forms.js" defer></script>
-
+</body>
 </html>
-
